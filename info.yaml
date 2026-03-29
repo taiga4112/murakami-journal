@@ -1,6 +1,6 @@
 title:
   ja: 造船所における切断・小組立工程間のモデル連結に基づく生産計画の生成と活用に関する研究
-  en: A Study on the Generation and Utilization of Production Plans Based on Model Integration Between Cutting and Sub-Assembly Processes in Shipyards
+  en: A Decoupled Modeling Approach for Cross-Process Schedule Propagation in Shipbuilding Production Systems
 authors:
   - name:
       ja: 満行泰河
@@ -19,7 +19,10 @@ abstract:
   ja: 
     このテンプレートは、2024年秋季講演会以降の日本船舶海洋工学会の講演会論文作成を想定して、Typstで作成しています。もちろん♡非公式♡のテンプレートですので、ご使用の際は自己責任でお願いします。
   en:
-    This template is designed for writing conference papers for the Japan Society of Naval Architects and Ocean Engineers (JASNAOE) from the 2024 Autumn Meeting onwards, created using Typst. Of course, this is an unofficial template, so please use it at your own risk.
+    This paper proposes a decoupled modeling approach for cross-process schedule propagation in shipbuilding production systems, with a focus on coordinating cutting and sub-assembly processes. In shipyards, production planning and coordination across processes are often performed independently and rely heavily on the experience of skilled planners, making it difficult to systematically evaluate the impact of schedule changes across processes. Existing approaches either model individual processes in isolation or require fully integrated models, which are costly to develop and maintain.
+    To address this challenge, this study introduces a framework in which independent process models are coupled through schedule information without full model integration. Specifically, forward and backward simulation-based coupling methods are developed using discrete-event simulation. The forward coupling propagates completion times from upstream processes to downstream processes, while the backward coupling propagates required start times from downstream processes to upstream processes. To implement this mechanism, an Auto-task formulation is introduced to convert schedule information into executable simulation tasks within each process model.
+    The proposed approach is implemented using a discrete-event simulation framework and applied to an actual shipyard case involving cutting and sub-assembly processes. Case studies demonstrate that the method can generate feasible production plans across processes and support rescheduling under due date changes. In particular, the approach enables quantitative identification of necessary adjustments in upstream processes to satisfy downstream scheduling requirements, which is difficult to achieve using single-process models.
+    These results indicate that the proposed decoupled simulation-based framework provides a practical and flexible solution for cross-process production planning and rescheduling in complex manufacturing systems. The approach contributes to the digitalization of shipyard production management by enabling systematic and quantitative evaluation of schedule propagation across processes.
 
 # attribute
 cover: true
