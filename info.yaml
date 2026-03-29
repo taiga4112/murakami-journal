@@ -1,33 +1,19 @@
 title:
-  ja: Typstで講演論文書こうぜ -テンプレートを勝手に作って何が悪い!!-
-  en: Let's write a conference paper with Typst -What's wrong with creating a template on our own!!-
-
+  ja: 造船所における切断・小組立工程間のモデル連結に基づく生産計画の生成と活用に関する研究
+  en: A Study on the Generation and Utilization of Production Plans Based on Model Integration Between Cutting and Sub-Assembly Processes in Shipyards
 authors:
   - name:
-      ja: 造森船一
-      en: Senichi Zomori
+      ja: 満行泰河
+      en: Taiga Mitsuyuki
     affiliation:
-      - 造船大学校
-    membership: 正会員
+      - Division of Systems Research, Faculty of Engineering, Yokohama National University
+    # membership: 正会員
   - name:
-      ja: 海尾学
-      en: Manabu Umio
+      ja: 村上拳太郎
+      en: Kentaro Murakami
     affiliation:
-      - 海洋大学
-      - 造船大学校
-    membership: 学生会員
-  - name:
-      ja: 造田船次郎
-      en: Senjiro Zoda
-    affiliation:
-      - 造船研究所
-    membership: 学生会員
-  - name:
-      ja: 学会一
-      en: Hajime Gakkai
-    affiliation:
-      - 日本船舶海洋工学会
-    membership: 学生会員
+      - Graduate School of Engineering Science, Yokohama National University
+    # membership: 学生会員
 
 abstract:
   ja: 
@@ -36,11 +22,11 @@ abstract:
     This template is designed for writing conference papers for the Japan Society of Naval Architects and Ocean Engineers (JASNAOE) from the 2024 Autumn Meeting onwards, created using Typst. Of course, this is an unofficial template, so please use it at your own risk.
 
 # attribute
-cover: false
+cover: true
 
-cover_title_ja_include: true
-cover_authors_ja_include: true
-cover_abstract_ja_include: true
+cover_title_ja_include: false
+cover_authors_ja_include: false
+cover_abstract_ja_include: false
 cover_title_en_include: true
 cover_authors_en_include: true
 cover_abstract_en_include: true
